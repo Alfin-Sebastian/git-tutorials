@@ -1,3 +1,4 @@
 Hello, I am learning Git!
 I am learning git and github
 I successfully uploaded my project to GitHub!
+I am now learning git pull.
