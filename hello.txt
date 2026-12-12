@@ -5,4 +5,3 @@ I am now learning git pull.
 Hello fom feature one
 Hello fom feature two
 
-This is unfinished work.
